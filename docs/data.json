@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "source": "Wikipedia",
   "players": [
     {
@@ -60,7 +60,7 @@
         50,
         35,
         30,
-        9
+        10
       ],
       "international": [
         9,
@@ -90,9 +90,9 @@
         8,
         3
       ],
-      "total_club": 839,
+      "total_club": 840,
       "total_international": 164,
-      "total": 1003,
+      "total": 1004,
       "first_year": 2001,
       "last_year": 2026
     },
@@ -236,7 +236,7 @@
         26,
         42,
         19,
-        10
+        11
       ],
       "international": [
         0,
@@ -263,9 +263,9 @@
         4,
         4
       ],
-      "total_club": 672,
+      "total_club": 673,
       "total_international": 92,
-      "total": 764,
+      "total": 765,
       "first_year": 2004,
       "last_year": 2026
     },
@@ -378,7 +378,7 @@
         1,
         0,
         11,
-        10
+        12
       ],
       "international": [
         0,
@@ -400,9 +400,9 @@
         0,
         1
       ],
-      "total_club": 381,
+      "total_club": 383,
       "total_international": 80,
-      "total": 461,
+      "total": 463,
       "first_year": 2009,
       "last_year": 2026
     },
@@ -436,7 +436,7 @@
         44,
         44,
         42,
-        17
+        20
       ],
       "international": [
         0,
@@ -452,9 +452,9 @@
         7,
         12
       ],
-      "total_club": 390,
+      "total_club": 393,
       "total_international": 67,
-      "total": 457,
+      "total": 460,
       "first_year": 2015,
       "last_year": 2026
     },
