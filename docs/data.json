@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "source": "Wikipedia",
   "players": [
     {
@@ -60,7 +60,7 @@
         50,
         35,
         30,
-        10
+        12
       ],
       "international": [
         9,
@@ -90,9 +90,9 @@
         8,
         3
       ],
-      "total_club": 840,
+      "total_club": 842,
       "total_international": 164,
-      "total": 1004,
+      "total": 1006,
       "first_year": 2001,
       "last_year": 2026
     },
@@ -488,7 +488,7 @@
         38,
         34,
         38,
-        14
+        17
       ],
       "international": [
         0,
@@ -504,9 +504,9 @@
         17,
         13
       ],
-      "total_club": 331,
+      "total_club": 334,
       "total_international": 68,
-      "total": 399,
+      "total": 402,
       "first_year": 2015,
       "last_year": 2026
     }
